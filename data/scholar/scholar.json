@@ -1,7 +1,7 @@
 {
   "name": "Abdallah Abouhajal",
   "author_id": "1I8SvsQAAAAJ",
-  "citations": 142,
+  "citations": 143,
   "h_index": 8,
   "i10_index": 7,
   "articles": [
@@ -12,7 +12,7 @@
     },
     {
       "title": "Overcoming barriers to machine learning applications in toxicity prediction",
-      "cited_by": 19,
+      "cited_by": 20,
       "year": "2024"
     },
     {
@@ -86,6 +86,6 @@
       "year": "2022"
     }
   ],
-  "fetched_at": "2026-12-03T06:12:08Z",
+  "fetched_at": "2026-12-07T06:12:03Z",
   "source": "https://scholar.google.com/citations?user=1I8SvsQAAAAJ"
 }
