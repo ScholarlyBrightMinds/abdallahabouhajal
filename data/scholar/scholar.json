@@ -1,7 +1,7 @@
 {
   "name": "Abdallah Abouhajal",
   "author_id": "1I8SvsQAAAAJ",
-  "citations": 143,
+  "citations": 144,
   "h_index": 8,
   "i10_index": 7,
   "articles": [
@@ -57,7 +57,7 @@
     },
     {
       "title": "Large language models in drug delivery: A review of the current landscape and future perspectives",
-      "cited_by": 2,
+      "cited_by": 3,
       "year": "2025"
     },
     {
@@ -86,6 +86,6 @@
       "year": "2022"
     }
   ],
-  "fetched_at": "2026-12-10T06:12:06Z",
+  "fetched_at": "2026-12-14T06:12:08Z",
   "source": "https://scholar.google.com/citations?user=1I8SvsQAAAAJ"
 }
