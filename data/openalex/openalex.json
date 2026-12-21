@@ -1,11 +1,11 @@
 {
   "orcid_id": "0009-0006-1807-2178",
-  "last_fetched": "2026-12-14T22:04:09.782822+00:00",
+  "last_fetched": "2026-12-21T12:44:12.826643+00:00",
   "summary": {
     "openalex_id": "https://openalex.org/A5102914480",
     "display_name": "Abdallah Abou Hajal",
     "works_count": 17,
-    "cited_by_count": 148,
+    "cited_by_count": 153,
     "h_index": 8,
     "i10_index": 6,
     "mean_citedness": 7.5,
@@ -65,7 +65,7 @@
     ],
     "full_name": "Abdallah Abou Hajal",
     "works_count": 17,
-    "cited_by_count": 148,
+    "cited_by_count": 153,
     "summary_stats": {
       "2yr_mean_citedness": 7.5,
       "h_index": 8,
@@ -203,7 +203,7 @@
       {
         "id": "https://openalex.org/T10211",
         "display_name": "Computational Drug Discovery Methods",
-        "value": 2.43e-05,
+        "value": 2.45e-05,
         "subfield": {
           "id": "https://openalex.org/subfields/3002",
           "display_name": "Drug Discovery"
@@ -220,7 +220,7 @@
       {
         "id": "https://openalex.org/T13702",
         "display_name": "Machine Learning in Healthcare",
-        "value": 1.92e-05,
+        "value": 1.93e-05,
         "subfield": {
           "id": "https://openalex.org/subfields/1702",
           "display_name": "Artificial Intelligence"
@@ -237,7 +237,7 @@
       {
         "id": "https://openalex.org/T12281",
         "display_name": "Animal testing and alternatives",
-        "value": 1.88e-05,
+        "value": 1.89e-05,
         "subfield": {
           "id": "https://openalex.org/subfields/3404",
           "display_name": "Small Animals"
@@ -254,7 +254,7 @@
       {
         "id": "https://openalex.org/T12534",
         "display_name": "Protein Degradation and Inhibitors",
-        "value": 1.8e-05,
+        "value": 1.81e-05,
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
@@ -271,7 +271,7 @@
       {
         "id": "https://openalex.org/T14240",
         "display_name": "E-Learning and COVID-19",
-        "value": 1.74e-05,
+        "value": 1.75e-05,
         "subfield": {
           "id": "https://openalex.org/subfields/3304",
           "display_name": "Education"
@@ -340,7 +340,7 @@
         "year": 2024,
         "works_count": 2,
         "oa_works_count": 2,
-        "cited_by_count": 18
+        "cited_by_count": 19
       },
       {
         "year": 2025,
@@ -352,7 +352,7 @@
         "year": 2026,
         "works_count": 6,
         "oa_works_count": 2,
-        "cited_by_count": 61
+        "cited_by_count": 65
       }
     ],
     "display_name_alternatives": [
@@ -365,7 +365,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5102914480",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5102914480",
-    "updated_date": "2026-12-09T09:54:34",
+    "updated_date": "2026-12-20T08:01:34",
     "created_date": "2022-05-22T00:00:00"
   },
   "works": [
@@ -580,13 +580,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7177,
+      "fwci": 0.7187,
       "is_authors_truncated": false,
       "has_fulltext": false,
-      "cited_by_count": 17,
+      "cited_by_count": 18,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62784471,
+        "value": 0.63235294,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -935,17 +935,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.8048999905586243
+          "score": 0.8048999905586243,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 121,
@@ -1589,14 +1589,14 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 14
+          "cited_by_count": 15
         },
         {
           "year": 2025,
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-12-19T07:32:56.254426",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -1799,7 +1799,7 @@
       "fwci": null,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 28,
+      "cited_by_count": 32,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": null,
       "cited_by_percentile_year": {
@@ -2124,8 +2124,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4392081340.pdf",
@@ -2175,7 +2175,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 10
+          "cited_by_count": 13
         },
         {
           "year": 2025,
@@ -2183,10 +2183,10 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 3
+          "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-12-04T08:57:22.847569",
+      "updated_date": "2026-12-19T07:32:56.254426",
       "created_date": "2024-02-23T00:00:00"
     },
     {
@@ -2374,13 +2374,13 @@
         "value_usd": 3080
       },
       "apc_paid": null,
-      "fwci": 0.3283,
+      "fwci": 0.3127,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 9,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.45302714,
+        "value": 0.44490472,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2711,22 +2711,22 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.9391000270843506
+          "score": 0.9391000270843506,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [
         {
-          "display_name": "Systematic Review",
-          "id": "https://openalex.org/study-designs/systematic-review"
+          "id": "https://openalex.org/study-designs/systematic-review",
+          "display_name": "Systematic Review"
         }
       ],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 94,
@@ -3118,18 +3118,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.4672,
+      "fwci": 1.3469,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7884482,
+        "value": 0.77798312,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 90,
+        "min": 89,
         "max": 95
       },
       "biblio": {
@@ -3525,8 +3525,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -4531,13 +4531,13 @@
         "currency": "USD",
         "value_usd": 1450
       },
-      "fwci": 3.8837,
+      "fwci": 3.7607,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 21,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94841387,
+        "value": 0.94629271,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -5012,27 +5012,27 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Quality education",
           "id": "https://metadata.un.org/sdg/4",
-          "score": 0.8278999924659729
+          "score": 0.8278999924659729,
+          "display_name": "Quality education"
         },
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.8048999905586243
+          "score": 0.8048999905586243,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [
         {
-          "display_name": "Observational Study",
-          "id": "https://openalex.org/study-designs/observational-study"
+          "id": "https://openalex.org/study-designs/observational-study",
+          "display_name": "Observational Study"
         }
       ],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4379768553.pdf",
@@ -6104,19 +6104,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.4779,
+      "fwci": 1.4546,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 20,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8277458,
+        "value": 0.82535561,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 92,
-        "max": 93
+        "min": 91,
+        "max": 92
       },
       "biblio": {
         "volume": "20",
@@ -6436,17 +6436,17 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.5683000087738037
+          "score": 0.5683000087738037,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4389680309.pdf",
@@ -6552,7 +6552,8 @@
             "norway-2",
             "poland-100",
             "russia-white-list-1",
-            "vabb-shw"
+            "vabb-shw",
+            "xinrui-top"
           ],
           "host_organization": "https://openalex.org/P4310320006",
           "host_organization_name": "American Chemical Society",
@@ -6852,19 +6853,19 @@
         "value_usd": 4500
       },
       "apc_paid": null,
-      "fwci": 1.5073,
+      "fwci": 1.4715,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 15,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83070301,
+        "value": 0.82652575,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 92,
-        "max": 93
+        "min": 91,
+        "max": 92
       },
       "biblio": {
         "volume": "64",
@@ -7197,7 +7198,8 @@
               "norway-2",
               "poland-100",
               "russia-white-list-1",
-              "vabb-shw"
+              "vabb-shw",
+              "xinrui-top"
             ],
             "host_organization": "https://openalex.org/P4310320006",
             "host_organization_name": "American Chemical Society",
@@ -7319,8 +7321,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 61,
@@ -8494,19 +8496,19 @@
         "currency": "USD",
         "value_usd": 1450
       },
-      "fwci": 2.959,
+      "fwci": 2.8653,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92683873,
+        "value": 0.92423823,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 90,
-        "max": 91
+        "min": 89,
+        "max": 90
       },
       "biblio": {
         "volume": "31",
@@ -8922,20 +8924,20 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Quality education",
           "id": "https://metadata.un.org/sdg/4",
-          "score": 0.975600004196167
+          "score": 0.975600004196167,
+          "display_name": "Quality education"
         },
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.5683000087738037
+          "score": 0.5683000087738037,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [
         {
-          "display_name": "Clinical Trial",
-          "id": "https://openalex.org/study-designs/clinical-trial"
+          "id": "https://openalex.org/study-designs/clinical-trial",
+          "display_name": "Clinical Trial"
         }
       ],
       "awards": [],
@@ -8947,8 +8949,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4318015227.pdf",
@@ -9841,19 +9843,19 @@
         "value_usd": 3620
       },
       "apc_paid": null,
-      "fwci": 0.1267,
+      "fwci": 0.1198,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.15261044,
+        "value": 0.14438503,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 83,
-        "max": 87
+        "max": 86
       },
       "biblio": {
         "volume": "115",
@@ -10254,17 +10256,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.4000000059604645
+          "score": 0.4000000059604645,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 62,
@@ -11342,7 +11344,7 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.4457,
+      "fwci": 0.4347,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 9,
@@ -11353,7 +11355,7 @@
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 80,
+        "min": 79,
         "max": 81
       },
       "biblio": {
@@ -11840,22 +11842,22 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.9391000270843506
+          "score": 0.9391000270843506,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [
         {
-          "display_name": "Study Protocol",
-          "id": "https://openalex.org/study-designs/study-protocol"
+          "id": "https://openalex.org/study-designs/study-protocol",
+          "display_name": "Study Protocol"
         }
       ],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4297184549.pdf",
@@ -12539,7 +12541,7 @@
           "author_position": "first",
           "author": {
             "id": "https://openalex.org/A5016367473",
-            "display_name": "Mohammad Hudaib",
+            "display_name": "Mohammad M. Hudaib",
             "type": null,
             "orcid": "https://orcid.org/0000-0003-1400-462X",
             "observed_orcids": [
@@ -12696,13 +12698,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.7157,
+      "fwci": 0.7153,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.61206581,
+        "value": 0.61202457,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -13036,8 +13038,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -13408,7 +13410,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-18T07:30:05.520858",
       "created_date": "2022-05-22T00:00:00"
     },
     {
@@ -13877,12 +13879,12 @@
         {
           "author_position": "middle",
           "author": {
-            "id": "https://openalex.org/A5043174913",
-            "display_name": "Vineetha Bharathan Menon",
+            "id": "https://openalex.org/A5023299936",
+            "display_name": "Vineetha Menon",
             "type": null,
-            "orcid": "https://orcid.org/0000-0002-2030-0962",
+            "orcid": "https://orcid.org/0000-0002-4431-0196",
             "observed_orcids": [
-              "https://orcid.org/0000-0002-2030-0962"
+              "https://orcid.org/0000-0002-4431-0196"
             ]
           },
           "acted_on_behalf_of": [],
@@ -14201,19 +14203,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.2883,
+      "fwci": 0.2825,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.46276323,
+        "value": 0.45938303,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 62,
-        "max": 68
+        "max": 67
       },
       "biblio": {
         "volume": "21",
@@ -14617,22 +14619,22 @@
       },
       "sustainable_development_goals": [
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.9940000176429749
+          "score": 0.9940000176429749,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [
         {
-          "display_name": "Observational Study",
-          "id": "https://openalex.org/study-designs/observational-study"
+          "id": "https://openalex.org/study-designs/observational-study",
+          "display_name": "Observational Study"
         }
       ],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4387366257.pdf",
@@ -15435,7 +15437,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-11T08:11:17.765722",
+      "updated_date": "2026-12-21T08:40:32.006807",
       "created_date": "2023-10-06T00:00:00"
     },
     {
@@ -15997,17 +15999,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.8371999859809875
+          "score": 0.8371999859809875,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -16704,9 +16706,9 @@
         "https://openalex.org/I161913731"
       ],
       "apc_list": {
-        "value": 3870,
+        "value": 4150,
         "currency": "USD",
-        "value_usd": 3870
+        "value_usd": 4150
       },
       "apc_paid": null,
       "fwci": 0.0,
@@ -17028,17 +17030,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.8560000061988831
+          "score": 0.8560000061988831,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 124,
@@ -17183,7 +17185,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163323193",
       "counts_by_year": [],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-18T07:30:05.520858",
       "created_date": "2026-06-04T00:00:00"
     },
     {
@@ -17584,8 +17586,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -18351,17 +18353,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Good health and well-being",
           "id": "https://metadata.un.org/sdg/3",
-          "score": 0.4043000042438507
+          "score": 0.4043000042438507,
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 150,
@@ -19019,8 +19021,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
